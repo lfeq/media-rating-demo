@@ -16,8 +16,8 @@ FastAPI backend that lets users register, authenticate, and review media items w
 ## Installation
 1. Clone the repository
    ```bash
-   git clone https://github.com/your-org/rating-app.git
-   cd rating-app
+   git clone https://github.com/lfeq/media-rating-demo
+   cd media-rating-demo
    ```
 2. Create and activate a virtual environment
    ```bash
